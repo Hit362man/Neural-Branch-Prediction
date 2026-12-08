@@ -127,7 +127,7 @@ print("Model parameters:",
 best_val_loss = float("inf")
 checkpoint_dir = ROOT / "checkpoints"
 checkpoint_dir.mkdir(exist_ok=True)
-checkpoint_path = checkpoint_dir / "mlp_mcf.pt"
+checkpoint_path = checkpoint_dir / "mlp_12workloads.pt"
 
 for epoch in range(EPOCHS):
     model.train()

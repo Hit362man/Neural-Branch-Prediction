@@ -13,6 +13,14 @@ WORKLOADS = {
     "gcc": 1,
     "perlbench": 2,
     "x264": 3,
+    "leela": 4,
+    "deepsjeng": 5,
+    "xz": 6,
+    "omnetpp": 7,
+    "xalancbmk": 8,
+    "exchange2": 9,
+    "wrf": 10,
+    "imagick": 11,
 }
 
 DATA.mkdir(exist_ok=True)
