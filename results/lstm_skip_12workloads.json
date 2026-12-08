@@ -1,0 +1,76 @@
+{
+  "description": "Offline direction-only test, chronological within-workload splits",
+  "model": "PC embedding + attention-pooling LSTM + raw history skip + MLP head",
+  "model_parameters": 60066,
+  "history_length": 32,
+  "seed": 42,
+  "epochs": 12,
+  "best_validation_loss": 0.10596153687583758,
+  "test": {
+    "loss": 0.1019289487202358,
+    "accuracy": 0.9551158672723074,
+    "samples": 207824,
+    "workloads": [
+      {
+        "workload": "MCF",
+        "samples": 21453,
+        "accuracy": 0.9865286906260197
+      },
+      {
+        "workload": "GCC",
+        "samples": 28039,
+        "accuracy": 0.9994650308498877
+      },
+      {
+        "workload": "Perlbench",
+        "samples": 13672,
+        "accuracy": 0.9747659449970744
+      },
+      {
+        "workload": "X264",
+        "samples": 5859,
+        "accuracy": 0.9697900665642601
+      },
+      {
+        "workload": "Leela",
+        "samples": 15553,
+        "accuracy": 0.8282003471998971
+      },
+      {
+        "workload": "Deepsjeng",
+        "samples": 14732,
+        "accuracy": 0.9043578604398588
+      },
+      {
+        "workload": "XZ",
+        "samples": 10538,
+        "accuracy": 0.7788954260770544
+      },
+      {
+        "workload": "OMNeT++",
+        "samples": 20049,
+        "accuracy": 0.9602473938849818
+      },
+      {
+        "workload": "Xalancbmk",
+        "samples": 30645,
+        "accuracy": 0.9923315385870451
+      },
+      {
+        "workload": "Exchange2",
+        "samples": 19096,
+        "accuracy": 0.9474759111855886
+      },
+      {
+        "workload": "WRF",
+        "samples": 12662,
+        "accuracy": 0.9993681882798926
+      },
+      {
+        "workload": "Imagick",
+        "samples": 15526,
+        "accuracy": 0.9969084116965091
+      }
+    ]
+  }
+}
